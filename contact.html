@@ -12,11 +12,20 @@
 <body>
     <header>
         <nav>
+            <input type="checkbox" id="sidebar-active">
+            <label for="sidebar-active" class="open-sidebar-button">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+            </label>
+
             <ul>
                 <li class="logo"><a href="#"><img src="/resources/logo.png" alt="LOGO"></a></li>
-                <li><a href="index.html/#hero">Acerca de mi</a></li>
-                <li><a href="index.html/#projects">Proyectos</a></li>
-                <li><a href="index.html/#skills">Mis Habilidades</a></li>
+                <label for="sidebar-active" class="close-sidebar-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+                </label>
+                <li><a href="#hero">Acerca de mi</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#skills">Mis Habilidades</a></li>
+                <li><a href="contact.html">Ponte en Contacto</a></li>
             </ul>
         </nav>
     </header>
