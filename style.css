@@ -41,6 +41,11 @@ nav li {
     margin-right: auto;
 }
 
+nav ul li .logo img {
+    position: relative;
+    margin-right: auto;
+}
+
 nav a {
     text-decoration: none;
     color: var(--backgroundBlue);
@@ -98,4 +103,145 @@ nav svg {
         display: flex;
 
     }
+}
+
+/*Hero section properties*/
+#hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 500px;
+    width: 100%;
+    align-items: center;
+}
+
+#hero h1 {
+    font-family: Comfortaa, Tahoma, sans-serif;
+    font-size: clamp(2rem, 100vw, 6rem);
+    padding: 1.5rem;
+    color: var(--emphasisBlue);
+}
+
+#hero h2 {
+    font-size: 16px;
+    font-weight: 300;
+}
+@media only screen and (max-width: 1085px)  {
+    #hero {
+        display: flex;
+        flex-direction: column;
+        height: 675px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    #hero h1 {
+        text-align: center;
+        margin-bottom: 100px;
+        margin-top: 100px;
+    }
+    #hero h2 {
+        width: 75vw;
+        height: 350px;
+    }
+}
+
+/*Profile section*/
+
+#profile {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--backgroundBlue);
+    color: #fff;
+}
+
+.info {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+#profile svg {
+    fill: #fff;
+}
+
+#profile a {
+    color: #fff;
+    text-decoration: none;
+    font-style: italic;
+}
+
+#profile a:hover {
+    color: var(--emphasisYellow);
+
+}
+
+/*Projects section*/
+#projects h3 {
+    color: #fff;
+    text-align: left;
+    font-size: 1.7rem;
+    align-self: flex-start;
+    padding: 20px;
+}
+#projects {
+    height: 300px;
+    background-color: var(--emphasisBlue);
+
+}
+.project-section {
+    display: flex;
+    row-gap: 20px;
+    column-gap: 2.5px;
+    justify-content: space-around;
+}
+.project {
+    height: 200px;
+    width: 31%;
+    background-color: var(--backgroundBeige);
+}
+
+#prox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+#prox h4 {
+    padding: 20px;
+    font-size: 2.15rem;
+}
+
+/*Skills section*/
+#skills {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: var(--emphasisYellow);
+}
+
+.skill {
+    box-sizing: border-box;
+    width: 45vw;
+    height: 65%;
+    border: var(--emphasisBlue) solid;
+    padding: 40px;
+    margin-top: 50px;
+}
+.skill h3, .skill li::marker {
+    color: var(--backgroundBlue);
+    font-size: 1.4rem;
+}
+
+.skill b {
+    color: var(--backgroundBlue);
+}
+
+/*Footer section*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 10px;
 }
