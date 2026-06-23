@@ -245,3 +245,46 @@ footer {
     height: 50px;
     padding: 10px;
 }
+
+/*----Contact me section---*/
+
+/*Fieldset section*/
+.cuestionario {
+    width: 100%;
+    height: 500px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 20px;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+.cuestionario fieldset input{
+    display: block;
+}
+#title {
+    align-content: center;
+}
+
+/*FAQ section*/
+
+#faq {
+    width: 100%;
+    height: auto;
+    background-color: var(--backgroundBlue);
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+#faq h2, #faq h3, #faq p {
+    color: #fff;
+}
+
+.questions h3 {
+    margin-top: 10px;
+}
+
+.faq-heading {
+    align-content: center;
+}
