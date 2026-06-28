@@ -9,10 +9,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Encode+Sans:wght@100..900&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/14629de770.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
         <nav>
+            <a href="#" class="logo"><img src="/resources/images/logo.png" alt="LOGO"></a>
             <input type="checkbox" id="sidebar-active">
             <label for="sidebar-active" class="open-sidebar-button">
                 <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
@@ -22,7 +24,6 @@
             </label>
 
             <ul>
-                <li class="logo"><a href="#"><img src="/resources/images/logo.png" alt="LOGO"></a></li>
                 <li><a href="#hero">Acerca de mi</a></li>
                 <li><a href="#projects">Proyectos</a></li>
                 <li><a href="#skills">Mis Habilidades</a></li>
@@ -36,22 +37,26 @@
             <h2>¡Hola! Soy Pablo Villegas, un licenciado en Biología al que le apasiona el mundo del desarrollo de tecnologias y automatización de procesos. Egresado de la Universidad Autonoma de San Luis Potosí conocí el mundo de la bioinformática durante el transcurso de mi carrera y me apasionó tanto que he estado afinando mis habilidades en el mundo de la informática en orden para averiguar como aplicarla al campo laboral al que tanto me gusta.</h2>
         </section>
         <section id="profile">
-            <svg class="photo" xmlns="http://www.w3.org/2000/svg" version="1.0" width="200px" height="350px" viewBox="0 0 1280.000000 1139.000000" preserveAspectRatio="xMidYMid meet">
-                <metadata>
-                Created by potrace 1.15, written by Peter Selinger 2001-2017
-                </metadata>
-                <g transform="translate(0.000000,1139.000000) scale(0.100000,-0.100000)" fill="lightgray" stroke="none">
-                <path d="M6126 11380 c-369 -29 -720 -101 -1003 -206 -146 -54 -384 -173 -508 -254 -493 -323 -823 -779 -1010 -1395 -86 -285 -126 -564 -132 -938 -11 -599 44 -817 279 -1100 45 -55 48 -62 48 -115 0 -88 27 -321 56 -481 127 -716 463 -1378 934 -1836 l92 -89 -22 -80 c-39 -144 -195 -496 -219 -496 -4 0 -564 -119 -1243 -265 -758 -162 -1270 -277 -1324 -296 -658 -231 -1053 -887 -1169 -1940 -32 -283 -31 -789 2 -1102 l6 -57 1751 -2 c963 -1 1704 -4 1646 -7 -85 -5 -96 -7 -60 -12 25 -4 74 -14 110 -22 471 -109 1552 -175 2445 -148 387 11 481 15 630 26 39 3 104 8 145 10 307 22 664 69 855 111 39 9 86 19 105 22 33 6 32 7 -20 12 -96 10 712 20 2080 26 729 3 1326 7 1327 8 1 1 -2 92 -7 202 -46 958 -164 1557 -405 2049 -193 394 -445 661 -768 815 -199 95 -114 76 -1642 365 -517 98 -943 181 -947 184 -4 3 -33 150 -65 327 l-59 321 96 100 c519 537 855 1308 922 2116 9 109 16 148 30 169 74 108 110 256 133 547 9 113 20 234 25 270 48 341 26 759 -60 1109 -125 514 -366 957 -705 1298 -202 202 -388 339 -633 462 -293 148 -570 231 -932 278 -146 18 -616 27 -784 14z"/>
-                </g>
-            </svg>
-            <h1 class="info">Mi perfil personal</h1>
-            <ul class="info">
-                <li><b>Mi nombre completo:</b> Pablo Teodoro Villegas Espericueta</li>
-                <li><b>Mi fecha de nacimiento:</b> 15 de noviembre del 2002</li>
-                <li><b>Mi correo electrónico personal:</b> <a href="mailto:teovillegas02@gmail.com">teovillegas02@gmail.com</a></li> 
-                <li><b>Ciudad en la que radico actualmente: </b> San Luis Potosí</li>
-                <li><b>Algo en lo que me encanta enfocarme en mis proyectos: </b> <em>la experiencia de usuario</em></li>
-            </ul>
+            <div class="photo">
+                <svg class="photo" xmlns="http://www.w3.org/2000/svg" version="1.0" width="200px" height="350px" viewBox="0 0 1280.000000 1139.000000" preserveAspectRatio="xMidYMid meet">
+                    <metadata>
+                    Created by potrace 1.15, written by Peter Selinger 2001-2017
+                    </metadata>
+                    <g transform="translate(0.000000,1139.000000) scale(0.100000,-0.100000)" fill="lightgray" stroke="none">
+                    <path d="M6126 11380 c-369 -29 -720 -101 -1003 -206 -146 -54 -384 -173 -508 -254 -493 -323 -823 -779 -1010 -1395 -86 -285 -126 -564 -132 -938 -11 -599 44 -817 279 -1100 45 -55 48 -62 48 -115 0 -88 27 -321 56 -481 127 -716 463 -1378 934 -1836 l92 -89 -22 -80 c-39 -144 -195 -496 -219 -496 -4 0 -564 -119 -1243 -265 -758 -162 -1270 -277 -1324 -296 -658 -231 -1053 -887 -1169 -1940 -32 -283 -31 -789 2 -1102 l6 -57 1751 -2 c963 -1 1704 -4 1646 -7 -85 -5 -96 -7 -60 -12 25 -4 74 -14 110 -22 471 -109 1552 -175 2445 -148 387 11 481 15 630 26 39 3 104 8 145 10 307 22 664 69 855 111 39 9 86 19 105 22 33 6 32 7 -20 12 -96 10 712 20 2080 26 729 3 1326 7 1327 8 1 1 -2 92 -7 202 -46 958 -164 1557 -405 2049 -193 394 -445 661 -768 815 -199 95 -114 76 -1642 365 -517 98 -943 181 -947 184 -4 3 -33 150 -65 327 l-59 321 96 100 c519 537 855 1308 922 2116 9 109 16 148 30 169 74 108 110 256 133 547 9 113 20 234 25 270 48 341 26 759 -60 1109 -125 514 -366 957 -705 1298 -202 202 -388 339 -633 462 -293 148 -570 231 -932 278 -146 18 -616 27 -784 14z"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="personal-info">
+                <h1 class="info">Mi perfil personal</h1>
+                <ul class="info">
+                    <li><b>Mi nombre completo:</b> Pablo Teodoro Villegas Espericueta</li>
+                    <li><b>Mi fecha de nacimiento:</b> 15 de noviembre del 2002</li>
+                    <li><b>Mi correo electrónico personal:</b> <a href="mailto:teovillegas02@gmail.com">teovillegas02@gmail.com</a></li>
+                    <li><b>Ciudad en la que radico actualmente: </b> San Luis Potosí</li>
+                    <li><b>Algo en lo que me encanta enfocarme en mis proyectos: </b> <em id="ux-button">la experiencia de usuario</em></li>
+                </ul>
+            </div>
         </section>
         <section id="projects">
             <h3>Proyectos Importantes</h3>

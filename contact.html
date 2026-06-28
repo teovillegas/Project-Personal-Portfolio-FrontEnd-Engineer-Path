@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Encode+Sans:wght@100..900&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/14629de770.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -19,7 +20,7 @@
             </label>
 
             <ul>
-                <li class="logo"><a href="#"><img src="/resources/images/logo.png" alt="LOGO"></a></li>
+                <li class="logo"><a href="index.html"><img src="/resources/images/logo.png" alt="LOGO"></a></li>
                 <label for="sidebar-active" class="close-sidebar-button">
                     <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
                 </label>
@@ -56,16 +57,28 @@
             </section>
         </div>
         <section id="faq">
-
-            <div class="faq-heading">
-                <h2>Preguntas rápidas:</h2>
-            </div>
+            <h2 class="faq-title">Preguntas rápidas:</h2>
             <div class="questions">
-                <h3 class="question">¿Cuánto se tardaría en terminar el proyecto?</h3>
-                <p class="answer">Todo depende de la complejidad del mismo y la disponibilidad que se tenga en el momento.</p>
-                <h3 class="question">¿Cuál es el costo por los servicios?</h3>
-                <p class="answer">Dependería de que tipos de servicios requieras. No dudes en contactarme para mostrarte el catalógo que ofrezco y sus respectivas cotizaciones.</p>
+
+                <div class="faq-item">
+                    <button class="question">
+                        <h3>¿Cuánto se tardaría en terminar el proyecto?</h3> <span class="icon">+</span>
+                    </button>
+                    <div class="answer">
+                        <p >Todo depende de la complejidad del mismo y la disponibilidad que se tenga en el momento.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="question">
+                        <h3>¿Cuál es el costo por los servicios?</h3> <span class="icon">+</span>
+                    </button>
+                    <div class="answer">
+                        <p>Dependería de que tipos de servicios requieras. No dudes en contactarme para mostrarte el catalógo que ofrezco y sus respectivas cotizaciones.</p>
+                    </div>
+                </div>
             </div>
+
         </section>
     </main>
     <footer>
